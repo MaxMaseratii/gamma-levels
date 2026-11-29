@@ -26,3 +26,6 @@
 2026-11-18 14:00 USD H FOMC Meeting Minutes
 2026-11-25 08:30 USD H Core PCE Price Index m/m
 2026-11-25 08:30 USD H Prelim GDP q/q
+2026-12-04 08:30 USD H Average Hourly Earnings m/m
+2026-12-04 08:30 USD H Non-Farm Employment Change
+2026-12-04 08:30 USD H Unemployment Rate

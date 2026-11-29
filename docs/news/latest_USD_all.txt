@@ -1,25 +1,23 @@
-2026-11-23 09:45 USD M Flash Manufacturing PMI
-2026-11-23 09:45 USD M Flash Services PMI
-2026-11-23 16:00 USD L FOMC Member Williams Speaks
-2026-11-24 08:15 USD L ADP Weekly Employment Change
-2026-11-24 09:00 USD L HPI m/m
-2026-11-24 09:00 USD L S&P/CS Composite-20 HPI y/y
-2026-11-24 10:00 USD M CB Consumer Confidence
-2026-11-24 10:00 USD L Richmond Manufacturing Index
-2026-11-24 16:30 USD L API Weekly Statistical Bulletin
-2026-11-25 07:25 USD L FOMC Member Bowman Speaks
-2026-11-25 08:30 USD L Core Durable Goods Orders m/m
-2026-11-25 08:30 USD H Core PCE Price Index m/m
-2026-11-25 08:30 USD L Durable Goods Orders m/m
-2026-11-25 08:30 USD L Personal Income m/m
-2026-11-25 08:30 USD L Personal Spending m/m
-2026-11-25 08:30 USD M Prelim GDP Price Index q/q
-2026-11-25 08:30 USD H Prelim GDP q/q
-2026-11-25 08:30 USD L Unemployment Claims
-2026-11-25 10:00 USD L New Home Sales
-2026-11-25 10:30 USD L Crude Oil Inventories
-2026-11-25 12:00 USD L Natural Gas Storage
-2026-11-25 14:00 USD L Beige Book
-2026-11-26 08:00 USD N Bank Holiday
-2026-11-27 08:30 USD L Goods Trade Balance
-2026-11-27 08:30 USD L Prelim Wholesale Inventories m/m
+2026-11-30 09:45 USD L Chicago PMI
+2026-12-01 09:45 USD L Final Manufacturing PMI
+2026-12-01 10:00 USD L Construction Spending m/m
+2026-12-01 10:00 USD L FOMC Member Bowman Speaks
+2026-12-01 10:00 USD M ISM Manufacturing PMI
+2026-12-01 10:00 USD L ISM Manufacturing Prices
+2026-12-01 10:00 USD M JOLTS Job Openings
+2026-12-01 10:10 USD L RCM/TIPP Economic Optimism
+2026-12-01 10:15 USD L Omdia Total Vehicle Sales
+2026-12-01 16:30 USD L API Weekly Statistical Bulletin
+2026-12-02 08:15 USD L ADP Non-Farm Employment Change
+2026-12-02 10:30 USD L Crude Oil Inventories
+2026-12-03 05:30 USD L Challenger Job Cuts y/y
+2026-12-03 08:30 USD L Unemployment Claims
+2026-12-03 09:45 USD L Final Services PMI
+2026-12-03 10:00 USD L Factory Orders m/m
+2026-12-03 10:00 USD M ISM Services PMI
+2026-12-03 10:30 USD L Natural Gas Storage
+2026-12-04 08:30 USD H Average Hourly Earnings m/m
+2026-12-04 08:30 USD H Non-Farm Employment Change
+2026-12-04 08:30 USD H Unemployment Rate
+2026-12-04 10:00 USD M Prelim UoM Consumer Sentiment
+2026-12-04 10:00 USD M Prelim UoM Inflation Expectations
