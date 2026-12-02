@@ -768,6 +768,7 @@ date,time,cur,imp,title,forecast,previous
 2026-12-01,05:00,EUR,M,CPI Flash Estimate y/y,3.8%,4.0%
 2026-12-01,05:00,EUR,M,Core CPI Flash Estimate y/y,2.6%,2.5%
 2026-12-01,07:50,GBP,L,MPC Member Breeden Speaks,,
+2026-12-01,09:13,NZD,L,GDT Price Index,,0.0%
 2026-12-01,09:30,CAD,L,Manufacturing PMI,,49.6
 2026-12-01,09:45,USD,L,Final Manufacturing PMI,54.5,54.5
 2026-12-01,10:00,USD,L,Construction Spending m/m,0.7%,-1.9%
@@ -775,9 +776,8 @@ date,time,cur,imp,title,forecast,previous
 2026-12-01,10:00,USD,M,ISM Manufacturing PMI,55.0,55.5
 2026-12-01,10:00,USD,L,ISM Manufacturing Prices,71.4,75.2
 2026-12-01,10:00,USD,M,JOLTS Job Openings,7.44M,7.52M
-2026-12-01,10:10,USD,L,RCM/TIPP Economic Optimism,49.3,48.5
+2026-12-01,10:02,USD,L,RCM/TIPP Economic Optimism,49.3,48.5
 2026-12-01,10:15,USD,L,Omdia Total Vehicle Sales,15.8M,15.5M
-2026-12-01,10:50,NZD,L,GDT Price Index,,0.0%
 2026-12-01,16:30,USD,L,API Weekly Statistical Bulletin,,
 2026-12-01,16:45,NZD,L,Building Consents m/m,,-7.9%
 2026-12-01,16:45,NZD,L,Overseas Trade Index q/q,3.1%,-9.0%
@@ -792,7 +792,7 @@ date,time,cur,imp,title,forecast,previous
 2026-12-02,05:00,EUR,L,Unemployment Rate,6.5%,6.5%
 2026-12-02,05:05,GBP,L,MPC Member Mann Speaks,,
 2026-12-02,08:15,USD,L,ADP Non-Farm Employment Change,80K,86K
-2026-12-02,10:30,USD,L,Crude Oil Inventories,,1.1M
+2026-12-02,10:30,USD,L,Crude Oil Inventories,1.0M,1.1M
 2026-12-02,19:00,NZD,L,ANZ Commodity Prices m/m,,0.6%
 2026-12-02,19:30,AUD,L,Goods Trade Balance,1.55B,2.83B
 2026-12-02,20:45,CNY,L,RatingDog Services PMI,50.7,50.8
@@ -808,11 +808,11 @@ date,time,cur,imp,title,forecast,previous
 2026-12-03,05:18,EUR,L,French 10-y Bond Auction,,
 2026-12-03,05:30,USD,L,Challenger Job Cuts y/y,,-71.3%
 2026-12-03,08:30,CAD,L,Labor Productivity q/q,-0.3%,1.0%
-2026-12-03,08:30,USD,L,Unemployment Claims,190K,189K
-2026-12-03,09:45,USD,L,Final Services PMI,54.8,54.7
+2026-12-03,08:30,USD,L,Unemployment Claims,192K,189K
+2026-12-03,09:45,USD,L,Final Services PMI,54.7,54.7
 2026-12-03,10:00,USD,L,Factory Orders m/m,0.4%,1.8%
 2026-12-03,10:00,USD,M,ISM Services PMI,54.6,54.5
-2026-12-03,10:30,USD,L,Natural Gas Storage,,-24B
+2026-12-03,10:30,USD,L,Natural Gas Storage,-21B,-24B
 2026-12-04,02:45,EUR,L,French Industrial Production m/m,0.2%,-0.5%
 2026-12-04,04:30,GBP,L,Construction PMI,44.2,43.6
 2026-12-04,05:00,EUR,L,Italian Retail Sales m/m,0.1%,0.1%
@@ -820,7 +820,7 @@ date,time,cur,imp,title,forecast,previous
 2026-12-04,08:30,CAD,H,Employment Change,19.2K,-4.7K
 2026-12-04,08:30,CAD,H,Unemployment Rate,6.7%,6.7%
 2026-12-04,08:30,USD,H,Average Hourly Earnings m/m,0.3%,0.4%
-2026-12-04,08:30,USD,H,Non-Farm Employment Change,94K,165K
+2026-12-04,08:30,USD,H,Non-Farm Employment Change,92K,165K
 2026-12-04,08:30,USD,H,Unemployment Rate,4.1%,4.1%
 2026-12-04,09:30,EUR,L,German Buba President Nagel Speaks,,
 2026-12-04,10:00,CAD,L,Ivey PMI,57.5,58.3

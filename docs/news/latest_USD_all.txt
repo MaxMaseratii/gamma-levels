@@ -5,7 +5,7 @@
 2026-12-01 10:00 USD M ISM Manufacturing PMI
 2026-12-01 10:00 USD L ISM Manufacturing Prices
 2026-12-01 10:00 USD M JOLTS Job Openings
-2026-12-01 10:10 USD L RCM/TIPP Economic Optimism
+2026-12-01 10:02 USD L RCM/TIPP Economic Optimism
 2026-12-01 10:15 USD L Omdia Total Vehicle Sales
 2026-12-01 16:30 USD L API Weekly Statistical Bulletin
 2026-12-02 08:15 USD L ADP Non-Farm Employment Change
