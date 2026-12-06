@@ -1,3 +1,8 @@
-2026-12-04 08:30 USD H Average Hourly Earnings m/m
-2026-12-04 08:30 USD H Non-Farm Employment Change
-2026-12-04 08:30 USD H Unemployment Rate
+2026-12-09 14:00 USD H FOMC Economic Projections
+2026-12-09 14:00 USD H FOMC Statement
+2026-12-09 14:00 USD H Federal Funds Rate
+2026-12-09 14:30 USD H FOMC Press Conference
+2026-12-10 08:30 USD H CPI m/m
+2026-12-10 08:30 USD H CPI y/y
+2026-12-10 08:30 USD H Core CPI m/m
+2026-12-10 08:30 USD H Core CPI y/y

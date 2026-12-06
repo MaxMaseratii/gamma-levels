@@ -1,23 +1,28 @@
-2026-11-30 09:45 USD L Chicago PMI
-2026-12-01 09:45 USD L Final Manufacturing PMI
-2026-12-01 10:00 USD L Construction Spending m/m
-2026-12-01 10:00 USD L FOMC Member Bowman Speaks
-2026-12-01 10:00 USD M ISM Manufacturing PMI
-2026-12-01 10:00 USD L ISM Manufacturing Prices
-2026-12-01 10:00 USD M JOLTS Job Openings
-2026-12-01 10:02 USD L RCM/TIPP Economic Optimism
-2026-12-01 10:15 USD L Omdia Total Vehicle Sales
-2026-12-01 16:30 USD L API Weekly Statistical Bulletin
-2026-12-02 08:15 USD L ADP Non-Farm Employment Change
-2026-12-02 10:30 USD L Crude Oil Inventories
-2026-12-03 05:30 USD L Challenger Job Cuts y/y
-2026-12-03 08:30 USD L Unemployment Claims
-2026-12-03 09:45 USD L Final Services PMI
-2026-12-03 10:00 USD L Factory Orders m/m
-2026-12-03 10:00 USD M ISM Services PMI
-2026-12-03 10:30 USD L Natural Gas Storage
-2026-12-04 08:30 USD H Average Hourly Earnings m/m
-2026-12-04 08:30 USD H Non-Farm Employment Change
-2026-12-04 08:30 USD H Unemployment Rate
-2026-12-04 10:00 USD M Prelim UoM Consumer Sentiment
-2026-12-04 10:00 USD M Prelim UoM Inflation Expectations
+2026-12-07 15:00 USD L Consumer Credit m/m
+2026-12-08 06:00 USD L NFIB Small Business Index
+2026-12-08 08:15 USD L ADP Weekly Employment Change
+2026-12-08 08:16 USD L ADP Weekly Employment Change
+2026-12-08 08:30 USD L Revised Nonfarm Productivity q/q
+2026-12-08 08:30 USD L Revised Unit Labor Costs q/q
+2026-12-08 08:30 USD L Trade Balance
+2026-12-08 13:01 USD L 10-y Bond Auction
+2026-12-08 16:30 USD L API Weekly Statistical Bulletin
+2026-12-09 10:00 USD L Existing Home Sales
+2026-12-09 10:00 USD L Final Wholesale Inventories m/m
+2026-12-09 10:30 USD L Crude Oil Inventories
+2026-12-09 14:00 USD H FOMC Economic Projections
+2026-12-09 14:00 USD H FOMC Statement
+2026-12-09 14:00 USD H Federal Funds Rate
+2026-12-09 14:30 USD H FOMC Press Conference
+2026-12-10 08:30 USD H CPI m/m
+2026-12-10 08:30 USD H CPI y/y
+2026-12-10 08:30 USD H Core CPI m/m
+2026-12-10 08:30 USD H Core CPI y/y
+2026-12-10 08:30 USD L Unemployment Claims
+2026-12-10 10:30 USD L Natural Gas Storage
+2026-12-10 13:01 USD L 30-y Bond Auction
+2026-12-10 14:00 USD L Federal Budget Balance
+2026-12-11 09:40 USD L FOMC Member Barkin Speaks
+2026-12-11 09:40 USD L FOMC Member Goolsbee Speaks
+2026-12-11 14:00 USD M FOMC Member Waller Speaks
+2026-12-11 14:15 USD L FOMC Member Cook Speaks
